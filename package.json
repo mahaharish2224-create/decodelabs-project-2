@@ -1,0 +1,21 @@
+{
+  "name": "todo-backend-api",
+  "version": "1.0.0",
+  "description": "A simple To-Do List Backend API built with Node.js, Express.js and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["todo", "api", "express", "mongodb", "nodejs"],
+  "author": "Maha",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
